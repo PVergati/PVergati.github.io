@@ -51,7 +51,7 @@
       "founder": {"@id": "https://pvergati.github.io/#person"},
       "areaServed": "Worldwide",
       "availableLanguage": ["English", "Italian"],
-      "priceRange": "€50–€500",
+      "priceRange": "From €50",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Services",
@@ -86,25 +86,25 @@
       <p class="lede">I clean and merge data, automate the repetitive work in Excel and Python, and write the reports people actually read. Engineer, 19 years in project management, postgraduate master’s in AI.</p>
       <div class="actions">
         <a class="button" href="mailto:pierpaolo.vergati@gmail.com?subject=Project%20request&amp;body=Hi%20Pierpaolo%2C%0D%0A%0D%0AWhat%20I%20need%3A%0D%0A%0D%0AFiles%20%28attached%2C%20or%20a%20sample%29%3A%0D%0A%0D%0ADeadline%3A%0D%0A%0D%0ABudget%20%28optional%29%3A%0D%0A">Email me your problem</a>
-        <span class="note">Free quote within 24 hours. No call needed.</span>
+        <span class="note">Free quote within 24 hours.</span>
       </div>
     </div>
 
-    <figure class="sheet" id="sheet">
+    <figure class="sheet clean" id="sheet">
       <div class="bar">
         <span><span class="state-raw">invoices_merged.csv, 6 rows</span><span class="state-clean">invoices_clean.csv, 4 rows</span></span>
-        <button type="button" class="toggle" id="sheet-toggle" aria-controls="sheet" aria-pressed="false">Show cleaned</button>
+        <button type="button" class="toggle" id="sheet-toggle" aria-controls="sheet" aria-pressed="true">Show original</button>
       </div>
       <table>
         <caption class="sr-only">Example: two invoice exports before and after cleanup</caption>
-        <thead><tr><th scope="col" style="width:44%">Client</th><th scope="col" style="width:30%">Invoice date</th><th scope="col">Amount €</th></tr></thead>
+        <thead><tr><th scope="col">Client</th><th scope="col">Date</th><th scope="col" class="num">Amount €</th></tr></thead>
         <tbody>
-          <tr><td><span class="fixed" data-raw="ACME srl" data-clean="Acme S.r.l.">ACME srl</span></td><td><span class="fixed" data-raw="03/04/24" data-clean="2024-04-03">03/04/24</span></td><td><span class="fixed" data-raw="1.250,00" data-clean="1,250.00">1.250,00</span></td></tr>
-          <tr class="dup"><td><span> Acme S.r.l.</span></td><td><span>2024-04-03</span></td><td><span>€1250</span></td></tr>
-          <tr><td><span>Nordlicht GmbH</span></td><td><span class="fixed" data-raw="4 Apr 2024" data-clean="2024-04-04">4 Apr 2024</span></td><td><span class="fixed" data-raw="980" data-clean="980.00">980</span></td></tr>
-          <tr class="dup"><td><span>nordlicht gmbh</span></td><td><span>04.04.2024</span></td><td><span>980.00</span></td></tr>
-          <tr><td><span>Brightwell Ltd</span></td><td><span class="fixed" data-raw="Apr 5, 2024" data-clean="2024-04-05">Apr 5, 2024</span></td><td><span class="fixed" data-raw="2,400.5" data-clean="2,400.50">2,400.5</span></td></tr>
-          <tr><td><span>Lumen SA</span></td><td><span class="fixed" data-raw="06-04-2024" data-clean="2024-04-06">06-04-2024</span></td><td><span class="fixed" data-raw="715 EUR" data-clean="715.00">715 EUR</span></td></tr>
+          <tr><td><span class="fixed" data-raw="ACME srl" data-clean="Acme S.r.l.">Acme S.r.l.</span></td><td><span class="fixed" data-raw="03/04/24" data-clean="2024-04-03">2024-04-03</span></td><td class="num"><span class="fixed" data-raw="1.250,00" data-clean="1,250.00">1,250.00</span></td></tr>
+          <tr class="dup"><td><span>Acme S.r.l.</span></td><td><span>2024-04-03</span></td><td class="num"><span>€1250</span></td></tr>
+          <tr><td><span>Nordlicht GmbH</span></td><td><span class="fixed" data-raw="4 Apr 2024" data-clean="2024-04-04">2024-04-04</span></td><td class="num"><span class="fixed" data-raw="980" data-clean="980.00">980.00</span></td></tr>
+          <tr class="dup"><td><span>nordlicht gmbh</span></td><td><span>04.04.2024</span></td><td class="num"><span>980.00</span></td></tr>
+          <tr><td><span>Brightwell Ltd</span></td><td><span class="fixed" data-raw="Apr 5, 2024" data-clean="2024-04-05">2024-04-05</span></td><td class="num"><span class="fixed" data-raw="2,400.5" data-clean="2,400.50">2,400.50</span></td></tr>
+          <tr><td><span>Lumen SA</span></td><td><span class="fixed" data-raw="06-04-2024" data-clean="2024-04-06">2024-04-06</span></td><td class="num"><span class="fixed" data-raw="715 EUR" data-clean="715.00">715.00</span></td></tr>
         </tbody>
       </table>
       <figcaption>Two exports merged: duplicates removed, dates and amounts in one format.</figcaption>
@@ -120,7 +120,7 @@
       <div class="titleblock">
         <figure class="photo"><img src="/assets/portrait.webp" alt="Pierpaolo Vergati" width="450" height="600"></figure>
         <dl class="cell l"><dt>Name</dt><dd>Pierpaolo Vergati</dd></dl>
-        <dl class="cell"><dt>Based in</dt><dd>Rome area, Italy. Working by email worldwide</dd></dl>
+        <dl class="cell"><dt>Based in</dt><dd>Rome area, Italy. Clients worldwide</dd></dl>
         <dl class="cell l"><dt>Background</dt><dd>Building engineer, MSc, Sapienza University of Rome</dd></dl>
         <dl class="cell"><dt>Experience</dt><dd>19 years in project management, projects from €300k to over €120M</dd></dl>
         <dl class="cell full"><dt>Postgraduate training</dt><dd>Two master’s degrees with honours: AI applied to construction (Sapienza University of Rome) and seismic design (Politecnico di Milano)</dd></dl>
@@ -135,35 +135,57 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="services-title">What I take off your plate</h2>
-        <p>Small, well-defined jobs that usually sit at the bottom of someone’s list. You describe the result you need; I deliver it, documented.</p>
+        <p>Some of the requests I receive most often. If yours looks different, describe it anyway: the quote tells you how I would approach it.</p>
       </div>
       <div class="groups">
         <article class="group">
-          <figure><img src="/assets/svc-data.webp" alt="Tangled blue threads that straighten into parallel lines" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-data.webp" alt="A cloud of glass particles aligning into a precise grid of light" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Clean and connect your data</h3>
-            <div class="service"><h4>Data cleanup</h4><p>Excel, CSV or PDF files that don’t match become one clean dataset: duplicates removed, formats unified, every change noted.</p><p class="time">Typically 2–4 days</p></div>
-            <div class="service"><h4>Quick fix</h4><p>A formula, macro or small script that does one job reliably, with a line on how to use it.</p><p class="time">Typically 1–2 days</p></div>
+            <div class="service"><h4>Data cleanup</h4><p>Excel, CSV or PDF files that don’t match become one clean dataset: duplicates removed, formats unified, every change noted.</p><p class="example">“Our CRM and the accounting export disagree on 2,000 customers. Which records are right?”</p></div>
+            <div class="service"><h4>Quick fix</h4><p>A formula, macro or small script that does one job reliably, with a line on how to use it.</p><p class="example">“This monthly Excel report breaks every time a new column appears.”</p></div>
           </div>
         </article>
         <article class="group">
-          <figure><img src="/assets/svc-automation.webp" alt="White domino tiles standing in a curved sequence" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-automation.webp" alt="A curved sequence of titanium blades crossed by a single line of blue light" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Automate the repetitive work</h3>
-            <div class="service"><h4>Workflow automation</h4><p>A Python or Excel tool that does in minutes what takes your team hours every week, with instructions anyone can follow.</p><p class="time">Typically 3–5 days</p></div>
-            <div class="service"><h4>Project reporting</h4><p>A progress and cost dashboard or report built from the data you already have, so status meetings start from facts.</p><p class="time">Typically 3–5 days</p></div>
+            <div class="service"><h4>Workflow automation</h4><p>A Python or Excel tool that does in minutes what takes your team hours every week, with instructions anyone can follow.</p><p class="example">“Every Monday two people spend the morning copying supplier prices into one sheet.”</p></div>
+            <div class="service"><h4>Project reporting</h4><p>A progress and cost dashboard or report built from the data you already have, so status meetings start from facts.</p><p class="example">“The board wants cost and progress for twelve projects on one page, updated every month.”</p></div>
           </div>
         </article>
         <article class="group">
-          <figure><img src="/assets/svc-research.webp" alt="Offset sheets of glass with blue edges" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-research.webp" alt="Layered glass panels and a beam of light converging to one point" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Decide with evidence</h3>
-            <div class="service"><h4>Research report</h4><p>A documented brief on a market, competitors or published research, with every claim linked to its source.</p><p class="time">Typically 3–5 days</p></div>
-            <div class="service"><h4>AI adoption review</h4><p>Where AI can save your team hours, which tools fit your work, and a 30-day plan to start, in a written report.</p><p class="time">Typically 5 days</p></div>
+            <div class="service"><h4>Research report</h4><p>A documented brief on a market, competitors or published research, with every claim linked to its source.</p><p class="example">“Who are the ten players in this market, and how do they price?”</p></div>
+            <div class="service"><h4>AI adoption review</h4><p>Where AI can save your team hours, which tools fit your work, and a 30-day plan to start, in a written report.</p><p class="example">“We pay for AI tools nobody uses. Where would they actually save time?”</p></div>
           </div>
         </article>
       </div>
-      <p class="pricing-note">Every project gets its own quote, based on the effort it really needs. Small fixes start around €50 and most projects fall between €50 and €500.</p>
+      <p class="pricing-note">Every project gets its own quote, based on the effort it really needs. Small fixes start around €50; larger projects are quoted in stages, so you always know what the next step costs.</p>
+    </div>
+  </section>
+
+  <section id="dashboards" class="lab" aria-labelledby="dash-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="dash-title">Dashboards that answer the question in the room</h2>
+        <p>Two examples built on sample data. Point at the charts, switch project or view: a delivered dashboard works the same way on your data, in Power BI, Excel or a web page.</p>
+      </div>
+      <article class="dash" id="dash-evm" aria-labelledby="evm-title">
+        <div class="dash-head">
+          <div><h3 id="evm-title">Project progress and cost</h3><p class="dash-sub">Planned value, earned value and actual cost, cumulative, with the indexes that say whether a project is late or over budget.</p></div>
+          <div class="dash-controls" role="group" aria-label="Project"></div>
+        </div>
+      </article>
+      <article class="dash" id="dash-sales" aria-labelledby="sales-title">
+        <div class="dash-head">
+          <div><h3 id="sales-title">Sales after the data cleanup</h3><p class="dash-sub">Three exports merged into one monthly view by channel, and how much the duplicates were inflating the totals.</p></div>
+          <div class="dash-controls" role="group" aria-label="View"></div>
+        </div>
+      </article>
+      <noscript><p class="dash-sub">The interactive examples need JavaScript.</p></noscript>
     </div>
   </section>
 
@@ -171,17 +193,17 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="how-title">How it works</h2>
-        <p>Everything happens by email, so you always have the scope, the price and the deadline in writing.</p>
+        <p>It starts with an email, so the scope, the price and the deadline are in writing from day one.</p>
       </div>
       <ol class="steps">
         <li><h3>Email the problem</h3><p>Attach the files or a sample, and say when you need the result.</p></li>
         <li><h3>Get a quote within 24 hours</h3><p>Price, delivery date and what’s included, in writing. Free, with no obligation.</p></li>
-        <li><h3>See a preview</h3><p>After a small advance you receive a preview of the finished result, so you know the work is done.</p></li>
-        <li><h3>Receive everything</h3><p>Pay the balance and get the full files, with one revision or change included.</p></li>
+        <li><h3>See a preview</h3><p>You see a preview of the finished result before paying anything, so you know the work is done.</p></li>
+        <li><h3>Receive everything</h3><p>Pay the advance and the balance, then get the full files, with one revision or change included.</p></li>
       </ol>
       <div class="promises">
-        <div><h3>No preview, no charge</h3><p>If I can’t deliver the preview, the advance comes back to you.</p></div>
-        <div><h3>Your files stay private</h3><p>Used only for your project and deleted 30 days after delivery.</p></div>
+        <div><h3>See it before you pay</h3><p>Nothing is due until you have seen the preview of the result.</p></div>
+        <div><h3>Confidentiality</h3><p>If you need it, I sign a non-disclosure agreement.</p></div>
         <div><h3>One revision included</h3><p>If something needs adjusting after delivery, it’s part of the price.</p></div>
       </div>
     </div>
@@ -191,10 +213,10 @@
     <div class="wrap">
       <div class="section-head"><h2 id="faq-title">Questions people ask first</h2></div>
       <div class="faq">
-        <details><summary>Do we need a call?</summary><p>No. Email keeps a written record of what we agreed and makes quotes faster. If a detail is unclear, I ask in writing.</p></details>
-        <details><summary>How do you price a project?</summary><p>On the effort it needs, after reading your request. Small fixes start around €50; most projects stay under €500. You get the price in writing before any work starts.</p></details>
+        <details><summary>Can we talk on a call?</summary><p>Yes, when the project needs one. Most requests are settled faster by email, which also keeps a written record of what we agreed.</p></details>
+        <details><summary>How do you price a project?</summary><p>On the effort it needs, after reading your request. Small fixes start around €50; larger projects are split into stages with a price for each. You get the price in writing before any work starts.</p></details>
         <details><summary>Do you use AI?</summary><p>Yes. I work with advanced AI tooling, which is why delivery takes days rather than weeks. Every deliverable is checked against your requirements before it reaches you.</p></details>
-        <details><summary>How do I pay?</summary><p>By PayPal, or another method we agree in the first emails. You pay a small advance, see the preview, then pay the balance. A receipt comes with every payment.</p></details>
+        <details><summary>How do I pay?</summary><p>By PayPal, or another method we agree in the first emails. You see the preview first, then pay an advance and the balance before receiving the files. A receipt comes with every payment.</p></details>
         <details><summary>Which languages do you work in?</summary><p>English and Italian.</p></details>
         <details><summary>What won’t you take on?</summary><p>Work that needs a licensed engineer’s signature, collecting data from websites that forbid it, and personal data gathered without consent.</p></details>
       </div>
@@ -211,7 +233,7 @@
           <a href="mailto:pierpaolo.vergati@gmail.com?subject=Project%20request&amp;body=Hi%20Pierpaolo%2C%0D%0A">pierpaolo.vergati@gmail.com</a>
         </div>
       </div>
-      <img src="/assets/about.webp" alt="A brass drafting compass and a pencil on grid paper" width="1600" height="1200" loading="lazy">
+      <img src="/assets/about.webp" alt="A quiet studio at night, a glass drawing table and the city beyond" width="1600" height="1200" loading="lazy">
     </div>
   </section>
 </main>
@@ -227,5 +249,6 @@
   </div>
 </footer>
 <script src="/sheet.js" defer></script>
+<script src="/dashboards.js" defer></script>
 </body>
 </html>

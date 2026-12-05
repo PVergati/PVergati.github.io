@@ -52,7 +52,7 @@
       "founder": {"@id": "https://pvergati.github.io/#person"},
       "areaServed": "Worldwide",
       "availableLanguage": ["Italiano", "Inglese"],
-      "priceRange": "€50–€500",
+      "priceRange": "Da 50 €",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Servizi",
@@ -87,25 +87,25 @@
       <p class="lede">Pulisco e unisco dati, automatizzo il lavoro ripetitivo in Excel e Python e scrivo report che si leggono davvero. Ingegnere, 19 anni di project management, master universitario in AI.</p>
       <div class="actions">
         <a class="button" href="mailto:pierpaolo.vergati@gmail.com?subject=Richiesta%20di%20lavoro&amp;body=Ciao%20Pierpaolo%2C%0D%0A%0D%0ACosa%20mi%20serve%3A%0D%0A%0D%0AFile%20%28allegati%2C%20o%20un%20esempio%29%3A%0D%0A%0D%0AScadenza%3A%0D%0A%0D%0ABudget%20%28facoltativo%29%3A%0D%0A">Scrivimi il tuo problema</a>
-        <span class="note">Preventivo gratuito entro 24 ore. Nessuna telefonata.</span>
+        <span class="note">Preventivo gratuito entro 24 ore.</span>
       </div>
     </div>
 
-    <figure class="sheet" id="sheet">
+    <figure class="sheet clean" id="sheet">
       <div class="bar">
         <span><span class="state-raw">fatture_unite.csv, 6 righe</span><span class="state-clean">fatture_pulite.csv, 4 righe</span></span>
-        <button type="button" class="toggle" id="sheet-toggle" aria-controls="sheet" aria-pressed="false">Mostra il risultato</button>
+        <button type="button" class="toggle" id="sheet-toggle" aria-controls="sheet" aria-pressed="true">Mostra l'originale</button>
       </div>
       <table>
         <caption class="sr-only">Esempio: due esportazioni di fatture prima e dopo la pulizia</caption>
-        <thead><tr><th scope="col" style="width:44%">Cliente</th><th scope="col" style="width:30%">Data fattura</th><th scope="col">Importo €</th></tr></thead>
+        <thead><tr><th scope="col">Cliente</th><th scope="col">Data</th><th scope="col" class="num">Importo €</th></tr></thead>
         <tbody>
-          <tr><td><span class="fixed" data-raw="ACME srl" data-clean="Acme S.r.l.">ACME srl</span></td><td><span class="fixed" data-raw="03/04/24" data-clean="03/04/2024">03/04/24</span></td><td><span class="fixed" data-raw="1.250,00" data-clean="1.250,00">1.250,00</span></td></tr>
-          <tr class="dup"><td><span> Acme S.r.l.</span></td><td><span>2024-04-03</span></td><td><span>€1250</span></td></tr>
-          <tr><td><span>Nordlicht GmbH</span></td><td><span class="fixed" data-raw="4 Apr 2024" data-clean="04/04/2024">4 Apr 2024</span></td><td><span class="fixed" data-raw="980" data-clean="980,00">980</span></td></tr>
-          <tr class="dup"><td><span>nordlicht gmbh</span></td><td><span>04.04.2024</span></td><td><span>980.00</span></td></tr>
-          <tr><td><span>Brightwell Ltd</span></td><td><span class="fixed" data-raw="Apr 5, 2024" data-clean="05/04/2024">Apr 5, 2024</span></td><td><span class="fixed" data-raw="2,400.5" data-clean="2.400,50">2,400.5</span></td></tr>
-          <tr><td><span>Lumen SA</span></td><td><span class="fixed" data-raw="06-04-2024" data-clean="06/04/2024">06-04-2024</span></td><td><span class="fixed" data-raw="715 EUR" data-clean="715,00">715 EUR</span></td></tr>
+          <tr><td><span class="fixed" data-raw="ACME srl" data-clean="Acme S.r.l.">Acme S.r.l.</span></td><td><span class="fixed" data-raw="03/04/24" data-clean="03/04/2024">03/04/2024</span></td><td class="num"><span class="fixed" data-raw="1.250,00" data-clean="1.250,00">1.250,00</span></td></tr>
+          <tr class="dup"><td><span>Acme S.r.l.</span></td><td><span>2024-04-03</span></td><td class="num"><span>€1250</span></td></tr>
+          <tr><td><span>Nordlicht GmbH</span></td><td><span class="fixed" data-raw="4 Apr 2024" data-clean="04/04/2024">04/04/2024</span></td><td class="num"><span class="fixed" data-raw="980" data-clean="980,00">980,00</span></td></tr>
+          <tr class="dup"><td><span>nordlicht gmbh</span></td><td><span>04.04.2024</span></td><td class="num"><span>980.00</span></td></tr>
+          <tr><td><span>Brightwell Ltd</span></td><td><span class="fixed" data-raw="Apr 5, 2024" data-clean="05/04/2024">05/04/2024</span></td><td class="num"><span class="fixed" data-raw="2,400.5" data-clean="2.400,50">2.400,50</span></td></tr>
+          <tr><td><span>Lumen SA</span></td><td><span class="fixed" data-raw="06-04-2024" data-clean="06/04/2024">06/04/2024</span></td><td class="num"><span class="fixed" data-raw="715 EUR" data-clean="715,00">715,00</span></td></tr>
         </tbody>
       </table>
       <figcaption>Due esportazioni unite: doppioni tolti, date e importi in un formato solo.</figcaption>
@@ -121,7 +121,7 @@
       <div class="titleblock">
         <figure class="photo"><img src="/assets/portrait.webp" alt="Pierpaolo Vergati" width="450" height="600"></figure>
         <dl class="cell l"><dt>Nome</dt><dd>Pierpaolo Vergati</dd></dl>
-        <dl class="cell"><dt>Sede</dt><dd>Area di Roma. Lavoro via mail con clienti ovunque</dd></dl>
+        <dl class="cell"><dt>Sede</dt><dd>Area di Roma. Clienti in tutto il mondo</dd></dl>
         <dl class="cell l"><dt>Formazione</dt><dd>Laurea magistrale in Ingegneria edile-architettura, Sapienza Università di Roma</dd></dl>
         <dl class="cell"><dt>Esperienza</dt><dd>19 anni di project management, progetti da 300 mila euro a oltre 120 milioni</dd></dl>
         <dl class="cell full"><dt>Master</dt><dd>Due master universitari con lode: AI applicata alle costruzioni (Sapienza Università di Roma) e progettazione sismica (Politecnico di Milano)</dd></dl>
@@ -136,35 +136,57 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="services-title">Che cosa posso toglierti di mano</h2>
-        <p>Lavori piccoli e ben definiti, di quelli che restano sempre in fondo alla lista. Tu descrivi il risultato che ti serve, io lo consegno documentato.</p>
+        <p>Alcune delle richieste che ricevo più spesso. Se la tua è diversa, descrivila lo stesso: il preventivo ti dice come la affronterei.</p>
       </div>
       <div class="groups">
         <article class="group">
-          <figure><img src="/assets/svc-data.webp" alt="Fili blu aggrovigliati che diventano linee parallele" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-data.webp" alt="Una nuvola di particelle di vetro che si ordina in una griglia di luce" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Dati puliti e collegati</h3>
-            <div class="service"><h4>Pulizia dei dati</h4><p>File Excel, CSV o PDF che non tornano diventano un solo dataset pulito: doppioni tolti, formati uniformi, ogni modifica annotata.</p><p class="time">Di solito 2–4 giorni</p></div>
-            <div class="service"><h4>Intervento rapido</h4><p>Una formula, una macro o un piccolo script che fa bene una cosa sola, con una riga su come usarlo.</p><p class="time">Di solito 1–2 giorni</p></div>
+            <div class="service"><h4>Pulizia dei dati</h4><p>File Excel, CSV o PDF che non tornano diventano un solo dataset pulito: doppioni tolti, formati uniformi, ogni modifica annotata.</p><p class="example">«Il CRM e l’export della contabilità non tornano su 2.000 clienti. Quali dati sono giusti?»</p></div>
+            <div class="service"><h4>Intervento rapido</h4><p>Una formula, una macro o un piccolo script che fa bene una cosa sola, con una riga su come usarlo.</p><p class="example">«Il report mensile in Excel si rompe ogni volta che compare una colonna nuova.»</p></div>
           </div>
         </article>
         <article class="group">
-          <figure><img src="/assets/svc-automation.webp" alt="Tessere del domino bianche in fila curva" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-automation.webp" alt="Una sequenza curva di lame di titanio attraversata da una linea di luce blu" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Via il lavoro ripetitivo</h3>
-            <div class="service"><h4>Automazione</h4><p>Uno strumento in Python o Excel che fa in pochi minuti quello che al tuo team costa ore ogni settimana, con istruzioni che chiunque può seguire.</p><p class="time">Di solito 3–5 giorni</p></div>
-            <div class="service"><h4>Report di progetto</h4><p>Un cruscotto o un report di avanzamento e costi costruito con i dati che hai già, così le riunioni partono dai fatti.</p><p class="time">Di solito 3–5 giorni</p></div>
+            <div class="service"><h4>Automazione</h4><p>Uno strumento in Python o Excel che fa in pochi minuti quello che al tuo team costa ore ogni settimana, con istruzioni che chiunque può seguire.</p><p class="example">«Ogni lunedì due persone passano la mattina a copiare i prezzi dei fornitori in un foglio solo.»</p></div>
+            <div class="service"><h4>Report di progetto</h4><p>Un cruscotto o un report di avanzamento e costi costruito con i dati che hai già, così le riunioni partono dai fatti.</p><p class="example">«Il consiglio vuole costi e avanzamento di dodici progetti in una pagina, aggiornata ogni mese.»</p></div>
           </div>
         </article>
         <article class="group">
-          <figure><img src="/assets/svc-research.webp" alt="Lastre di vetro sfalsate con i bordi blu" width="1600" height="1200" loading="lazy"></figure>
+          <figure><img src="/assets/svc-research.webp" alt="Lastre di vetro in profondità e un fascio di luce che converge in un punto" width="1600" height="1200" loading="lazy"></figure>
           <div>
             <h3>Decisioni basate sui fatti</h3>
-            <div class="service"><h4>Ricerca documentata</h4><p>Un dossier su un mercato, sui concorrenti o sulla letteratura pubblicata, con ogni affermazione collegata alla sua fonte.</p><p class="time">Di solito 3–5 giorni</p></div>
-            <div class="service"><h4>Analisi per l’adozione dell’AI</h4><p>Dove l’AI può far risparmiare ore al tuo team, quali strumenti fanno al caso tuo e un piano di 30 giorni per partire, in un rapporto scritto.</p><p class="time">Di solito 5 giorni</p></div>
+            <div class="service"><h4>Ricerca documentata</h4><p>Un dossier su un mercato, sui concorrenti o sulla letteratura pubblicata, con ogni affermazione collegata alla sua fonte.</p><p class="example">«Chi sono i dieci attori di questo mercato e come fanno i prezzi?»</p></div>
+            <div class="service"><h4>Analisi per l’adozione dell’AI</h4><p>Dove l’AI può far risparmiare ore al tuo team, quali strumenti fanno al caso tuo e un piano di 30 giorni per partire, in un rapporto scritto.</p><p class="example">«Paghiamo strumenti di AI che nessuno usa. Dove farebbero davvero risparmiare tempo?»</p></div>
           </div>
         </article>
       </div>
-      <p class="pricing-note">Ogni lavoro ha il suo preventivo, calcolato sull’impegno che richiede davvero. I piccoli interventi partono da circa 50 € e la maggior parte dei lavori sta fra 50 e 500 €.</p>
+      <p class="pricing-note">Ogni lavoro ha il suo preventivo, calcolato sull’impegno che richiede davvero. I piccoli interventi partono da circa 50 €; i progetti più grandi si preventivano per fasi, così sai sempre quanto costa il passo successivo.</p>
+    </div>
+  </section>
+
+  <section id="dashboards" class="lab" aria-labelledby="dash-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="dash-title">Cruscotti che rispondono alla domanda della riunione</h2>
+        <p>Due esempi costruiti su dati d’esempio. Passa sui grafici, cambia progetto o vista: un cruscotto consegnato funziona allo stesso modo sui tuoi dati, in Power BI, in Excel o in una pagina web.</p>
+      </div>
+      <article class="dash" id="dash-evm" aria-labelledby="evm-title">
+        <div class="dash-head">
+          <div><h3 id="evm-title">Avanzamento e costi di progetto</h3><p class="dash-sub">Valore pianificato, valore guadagnato e costo effettivo, cumulati, con gli indici che dicono se un progetto è in ritardo o fuori budget.</p></div>
+          <div class="dash-controls" role="group" aria-label="Progetto"></div>
+        </div>
+      </article>
+      <article class="dash" id="dash-sales" aria-labelledby="sales-title">
+        <div class="dash-head">
+          <div><h3 id="sales-title">Vendite dopo la pulizia dei dati</h3><p class="dash-sub">Tre esportazioni unite in una vista mensile per canale, e quanto i doppioni gonfiavano i totali.</p></div>
+          <div class="dash-controls" role="group" aria-label="Vista"></div>
+        </div>
+      </article>
+      <noscript><p class="dash-sub">Gli esempi interattivi richiedono JavaScript.</p></noscript>
     </div>
   </section>
 
@@ -172,17 +194,17 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="how-title">Come funziona</h2>
-        <p>Tutto avviene via mail: che cosa si fa, il prezzo e la scadenza restano sempre per iscritto.</p>
+        <p>Si comincia con una mail, così che cosa si fa, il prezzo e la scadenza sono per iscritto dal primo giorno.</p>
       </div>
       <ol class="steps">
         <li><h3>Scrivimi il problema</h3><p>Allega i file o un esempio e dimmi quando ti serve il risultato.</p></li>
         <li><h3>Preventivo entro 24 ore</h3><p>Prezzo, data di consegna e che cosa è compreso, per iscritto. Gratuito e senza impegno.</p></li>
-        <li><h3>Guarda l’anteprima</h3><p>Dopo un piccolo anticipo ricevi un’anteprima del risultato finito: vedi che il lavoro è fatto.</p></li>
-        <li><h3>Ricevi tutto</h3><p>Saldi e ricevi i file completi, con una revisione o modifica compresa.</p></li>
+        <li><h3>Guarda l’anteprima</h3><p>Vedi un’anteprima del risultato finito prima di pagare qualsiasi cosa: sai che il lavoro è fatto.</p></li>
+        <li><h3>Ricevi tutto</h3><p>Versi anticipo e saldo e ricevi i file completi, con una revisione o modifica compresa.</p></li>
       </ol>
       <div class="promises">
-        <div><h3>Niente anteprima, niente costi</h3><p>Se non ti consegno l’anteprima, l’anticipo ti torna indietro.</p></div>
-        <div><h3>I tuoi file restano riservati</h3><p>Usati solo per il tuo lavoro e cancellati 30 giorni dopo la consegna.</p></div>
+        <div><h3>Prima vedi, poi paghi</h3><p>Non devi nulla finché non hai visto l’anteprima del risultato.</p></div>
+        <div><h3>Riservatezza</h3><p>Se ti serve, firmo un accordo di riservatezza.</p></div>
         <div><h3>Una revisione compresa</h3><p>Se dopo la consegna serve un ritocco, è già nel prezzo.</p></div>
       </div>
     </div>
@@ -192,10 +214,10 @@
     <div class="wrap">
       <div class="section-head"><h2 id="faq-title">Le domande che si fanno per prime</h2></div>
       <div class="faq">
-        <details><summary>Serve una telefonata?</summary><p>No. La mail lascia traccia scritta di ciò che concordiamo e rende i preventivi più rapidi. Se un dettaglio non è chiaro, chiedo per iscritto.</p></details>
-        <details><summary>Come stabilisci il prezzo?</summary><p>In base all’impegno, dopo aver letto la richiesta. I piccoli interventi partono da circa 50 €; la maggior parte dei lavori resta sotto i 500 €. Ricevi il prezzo per iscritto prima che il lavoro cominci.</p></details>
+        <details><summary>Possiamo sentirci in videochiamata?</summary><p>Sì, quando il progetto lo richiede. La maggior parte delle richieste si chiude prima via mail, che lascia anche traccia scritta di ciò che concordiamo.</p></details>
+        <details><summary>Come stabilisci il prezzo?</summary><p>In base all’impegno, dopo aver letto la richiesta. I piccoli interventi partono da circa 50 €; i progetti più grandi si dividono in fasi, ciascuna con il suo prezzo. Ricevi il prezzo per iscritto prima che il lavoro cominci.</p></details>
         <details><summary>Usi l’intelligenza artificiale?</summary><p>Sì. Lavoro con strumenti di AI avanzati, ed è per questo che consegno in giorni e non in settimane. Ogni consegna viene controllata rispetto a ciò che hai chiesto prima di arrivarti.</p></details>
-        <details><summary>Come si paga?</summary><p>Con PayPal o con un altro metodo che concordiamo nelle prime mail. Versi un piccolo anticipo, guardi l’anteprima, poi saldi. Per ogni pagamento ricevi una ricevuta.</p></details>
+        <details><summary>Come si paga?</summary><p>Con PayPal o con un altro metodo che concordiamo nelle prime mail. Prima guardi l’anteprima, poi versi anticipo e saldo e ricevi i file. Per ogni pagamento ricevi una ricevuta.</p></details>
         <details><summary>In che lingue lavori?</summary><p>Italiano e inglese.</p></details>
         <details><summary>Che cosa non accetti?</summary><p>Lavori che richiedono la firma di un ingegnere abilitato, la raccolta di dati da siti che la vietano e dati personali raccolti senza consenso.</p></details>
       </div>
@@ -212,7 +234,7 @@
           <a href="mailto:pierpaolo.vergati@gmail.com?subject=Richiesta%20di%20lavoro&amp;body=Ciao%20Pierpaolo%2C%0D%0A">pierpaolo.vergati@gmail.com</a>
         </div>
       </div>
-      <img src="/assets/about.webp" alt="Un compasso d’ottone e una matita su carta millimetrata" width="1600" height="1200" loading="lazy">
+      <img src="/assets/about.webp" alt="Uno studio silenzioso di notte, un tavolo di vetro e la città sullo sfondo" width="1600" height="1200" loading="lazy">
     </div>
   </section>
 </main>
@@ -228,5 +250,6 @@
   </div>
 </footer>
 <script src="/sheet.js" defer></script>
+<script src="/dashboards.js" defer></script>
 </body>
 </html>

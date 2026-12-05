@@ -1,32 +1,16 @@
-// The example table in the opening: shows the raw export, then sorts itself once; the button switches back and forth.
+/* Tabella d'esempio in alto: passa all'istante fra file originale e file pulito, senza dissolvenze. */
 (() => {
   const sheet = document.getElementById("sheet");
-  const toggle = document.getElementById("sheet-toggle");
-  if (!sheet || !toggle) return;
-  const labels = document.documentElement.lang === "it"
-    ? { clean: "Mostra il risultato", raw: "Mostra l’originale" }
-    : { clean: "Show cleaned", raw: "Show original" };
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  const duplicates = sheet.querySelectorAll("tr.dup");
-  let hideTimer;
-
-  const show = (clean) => {
-    clearTimeout(hideTimer);
-    if (!clean) duplicates.forEach((row) => row.classList.remove("gone"));
-    else hideTimer = setTimeout(() => duplicates.forEach((row) => row.classList.add("gone")), reduce ? 0 : 1000);
+  const button = document.getElementById("sheet-toggle");
+  if (!sheet || !button) return;
+  const it = document.documentElement.lang === "it";
+  const labels = it ? { raw: "Mostra il file pulito", clean: "Mostra l'originale" } : { raw: "Show cleaned", clean: "Show original" };
+  const set = (clean) => {
     sheet.classList.toggle("clean", clean);
-    toggle.setAttribute("aria-pressed", String(clean));
-    toggle.textContent = clean ? labels.raw : labels.clean;
-    sheet.querySelectorAll("[data-clean]").forEach((cell) => {
-      const next = clean ? cell.dataset.clean : cell.dataset.raw;
-      if (reduce) { cell.textContent = next; return; }
-      cell.style.opacity = "0";
-      setTimeout(() => { cell.textContent = next; cell.style.opacity = "1"; }, 250);
-    });
+    sheet.querySelectorAll(".fixed").forEach((cell) => { cell.textContent = clean ? cell.dataset.clean : cell.dataset.raw; });
+    button.setAttribute("aria-pressed", String(clean));
+    button.textContent = clean ? labels.clean : labels.raw;
   };
-
-  toggle.textContent = labels.clean;
-  toggle.addEventListener("click", () => show(!sheet.classList.contains("clean")));
-  setTimeout(() => show(true), reduce ? 0 : 1400);
+  button.addEventListener("click", () => set(!sheet.classList.contains("clean")));
+  set(true);
 })();
